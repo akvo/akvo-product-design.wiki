@@ -1,1 +1,1 @@
-Database configurations are described in cartodb/config/database.yml.sample
+User management
