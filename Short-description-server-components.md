@@ -1,6 +1,10 @@
 #### Postgres
 PostgreSQL database with PostGIS extention. Used to store users and data tables.
 
+#### CartoDB-PostgreSQL extention
+The CartoDB PostgreSQL extension is a module to load into each CartoDB user database to perform cartodb-specific security and functionality checks.
+More info: https://github.com/CartoDB/cartodb-postgresql/wiki, https://github.com/CartoDB/cartodb-postgresql
+
 #### Redis
 Redis server, used to cache image tiles and user information
 
