@@ -28,6 +28,7 @@ port: 5432
 Maintenance database: postgres
 username: postgres
 password: empty (no really, empty)
+```
 
 ### Configuration
 Configure the application constants:
