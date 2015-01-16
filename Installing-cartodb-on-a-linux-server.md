@@ -28,3 +28,12 @@ port: 5432
 Maintenance database: postgres
 username: postgres
 password: empty (no really, empty)
+
+### Configuration
+Configure the application constants:
+`mv config/app_config.yml.sample config/app_config.yml`
+`vim config/app_config.yml`
+
+Configure your postgres database connection details:
+`mv config/database.yml.sample config/database.yml`
+`vim config/database.yml`
