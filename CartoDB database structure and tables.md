@@ -2,7 +2,7 @@ Database configurations are described in cartodb/config/database.yml.sample
 
 1. In production, the table that holds cartodb internal administration stuff is `carto_db_production`. In development, it is `carto_db_development`
 
-3. Data tables are stored .... More info on the Cartodb data table definition: https://github.com/CartoDB/cartodb-postgresql/wiki/CartoDB-user-table
+3. Data tables are stored in the user database.  More info on the Cartodb data table definition: https://github.com/CartoDB/cartodb-postgresql/wiki/CartoDB-user-table
 
 #### table carto_db_development
 * 2 extensions: plpgsql (PL/pgSQL procedural language), and uuid-ossp (generate universally unique identifiers (UUIDs)) 
