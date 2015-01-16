@@ -1,6 +1,10 @@
-[[Installing cartodb on a linux server]]
+1. [[Installing cartodb on a linux server]]
 
-[[Short description server components]]
+2. [[Short description server components]]
+
+3. [[CartoDB user management]]
+
+4. [[CartoDB data tables]]
 
 CartoDB in docker:
 https://groups.google.com/forum/m/#!topic/cartodb/rUOqIdp6xwQ
