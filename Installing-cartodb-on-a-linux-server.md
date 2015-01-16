@@ -11,7 +11,10 @@
 5. At the end of the install script, the system parts are started.
 
 Starting only the rails app:
+```
+cd /usr/local/src/cartodb
 bundle exec rails s -d -p 3000
+````
 
 ###Browser
 
