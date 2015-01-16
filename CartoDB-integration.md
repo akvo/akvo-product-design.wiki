@@ -4,7 +4,7 @@
 
 3. [[CartoDB user management]]
 
-4. [[CartoDB data tables]]
+4. [[CartoDB database structure and tables]]
 
 CartoDB in docker:
 https://groups.google.com/forum/m/#!topic/cartodb/rUOqIdp6xwQ
