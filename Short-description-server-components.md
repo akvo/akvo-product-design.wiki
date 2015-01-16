@@ -5,7 +5,7 @@ PostgreSQL database with PostGIS extention. Used to store users and data tables.
 Redis server, used to cache image tiles and user information
 
 #### Windshaft-cartodb
-Maps tile API. Used to generate maps based on data hosted in postgres and styled using CartoCSS. API generates a XYZ-based URL to fetch Web Mercator projected tiles using web clients such as Leaflet, Google Maps, or OpenLayers.
+Node.js app. Maps tile API. Used to generate maps based on data hosted in postgres and styled using CartoCSS. API generates a XYZ-based URL to fetch Web Mercator projected tiles using web clients such as Leaflet, Google Maps, or OpenLayers.
 
 Two types of maps are possible:
 * Anonymous maps - public cartoDB data
@@ -14,7 +14,7 @@ Two types of maps are possible:
 More info: http://docs.cartodb.com/cartodb-platform/maps-api.html
 
 #### Cartodb-SQL-API
-CartoDB’s SQL API allows a client to interact with tables and data in the postgres database as if running SQL statements against a normal database.
+Node.js app. CartoDB’s SQL API allows a client to interact with tables and data in the postgres database as if running SQL statements against a normal database.
 
 More info: http://docs.cartodb.com/cartodb-platform/sql-api.html
  
