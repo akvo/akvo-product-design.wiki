@@ -10,6 +10,9 @@
 
 5. At the end of the install script, the system parts are started.
 
+Starting only the rails app:
+bundle exec rails s -p -d 3000
+
 ###Browser
 
 1. The settings use user=monkey and subdomain=monkey. This means that the server expects to run from `http://monkey.localhost.lan:3000/`. To accomplish this, add an entry to /etc/hosts to forward this address to your VPS, for example: 
