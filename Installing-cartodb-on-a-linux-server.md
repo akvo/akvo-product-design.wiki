@@ -23,7 +23,7 @@ bundle exec rails s -d -p 3000
 `redis-cli ping` responds with 'PONG', will run on port 6379
 
 or: `ps -ef|grep redis-server`
-redis-server
+
 * sql api
 list node processes: `ps -ef|grep node` (don't get confused by the grep process item itself)
 
