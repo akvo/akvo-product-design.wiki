@@ -15,6 +15,22 @@ Starting only the rails app:
 cd /usr/local/src/cartodb
 bundle exec rails s -d -p 3000
 ````
+### Checking if all the processes run:
+* postgres
+`sudo service postgresql status`
+
+* redis
+`redis-cli ping` responds with 'PONG', will run on port 6379
+
+or: `ps -ef|grep redis-server`
+redis-server
+* sql api
+list node processes: `ps -ef|grep node` (don't get confused by the grep process item itself)
+
+* windshaft
+list node processes: `ps -ef|grep node` (don't get confused by the grep process item itself)
+
+* rails app
 
 ###Browser
 
