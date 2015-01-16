@@ -13,6 +13,7 @@ Server:
 Browser:
 
 1. The settings use user=monkey and subdomain=monkey. This means that the server expects to run from `http://monkey.localhost.lan:3000/`. To accomplish this, add an entry to /etc/hosts to forward this address to your VPS, for example: 
+
 `xx.xxx.xx.xxx monkey.localhost.lan`
 
 2. Go to `http://monkey.localhost.lan:3000/dashboard` in the browser, and use the username and password as set in the settings file (in this case, both are 'monkey'). You should be able to login to the cartodb dashboard now.
