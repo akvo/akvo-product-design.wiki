@@ -1,17 +1,17 @@
 Welcome to the akvo-product-design wiki!
 
 ## Design process
-[Akvo Product Design repository] (https://github.com/akvo/akvo-product-design/issues)
-[Product Workflow (waffle board)] (https://waffle.io/akvo/akvo-product-design)
-[Product Roadmap (Trello board)] (https://trello.com/b/3GEROsfG/akvo-products-roadmap)
-[Product Ideas and Issues (Trello board)](https://trello.com/b/FTgp4qPE/product-ideas-and-issues)
+* [Akvo Product Design repository] (https://github.com/akvo/akvo-product-design/issues)
+* [Product Workflow (waffle board)] (https://waffle.io/akvo/akvo-product-design)
+* [Product Roadmap (Trello board)] (https://trello.com/b/3GEROsfG/akvo-products-roadmap)
+* [Product Ideas and Issues (Trello board)](https://trello.com/b/FTgp4qPE/product-ideas-and-issues)
 
 ##Product specific links
 ### Akvo DASH
-[Akvo Product Design repository] (https://github.com/akvo/akvo-product-design/issues?q=is%3Aopen+is%3Aissue+label%3ADASH)
-[Product Workflow (waffle board)] (https://waffle.io/akvo/akvo-product-design)
-[Product Roadmap (Trello board)] (https://trello.com/b/3GEROsfG/akvo-products-roadmap)
-[Product Ideas and Issues (Trello board)](https://trello.com/b/FTgp4qPE/product-ideas-and-issues)
+* [Akvo Product Design repository] (https://github.com/akvo/akvo-product-design/issues?q=is%3Aopen+is%3Aissue+label%3ADASH)
+* [Product Workflow (waffle board)] (https://waffle.io/akvo/akvo-product-design)
+* [Product Roadmap (Trello board)] (https://trello.com/b/3GEROsfG/akvo-products-roadmap)
+* [Product Ideas and Issues (Trello board)](https://trello.com/b/FTgp4qPE/product-ideas-and-issues)
 
 ### Akvo FLOW
 [Akvo Product Design repository] (https://github.com/akvo/akvo-product-design/issues?q=is%3Aopen+is%3Aissue+label%3AFLOW)
