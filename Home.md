@@ -8,7 +8,7 @@ Welcome to the akvo-product-design wiki!
 
 |   |   |   |
 |---|---|---|
-|  [/images/designRepo.png] |   |   |
+|  [[/images/designRepo.png]] |   |   |
 |   |   |   |
 |   |   |   |
 
