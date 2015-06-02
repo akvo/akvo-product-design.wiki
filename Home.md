@@ -8,10 +8,11 @@ Welcome to the akvo-product-design wiki!
 |[Product Roadmap] (https://trello.com/b/3GEROsfG/akvo-products-roadmap)|   |[Product Ideas and Issues](https://trello.com/b/FTgp4qPE/product-ideas-and-issues)|
 |---|---|---|
 |[![](https://raw.githubusercontent.com/akvo/akvo-product-design/master/images/productRoadmap.png)](https://trello.com/b/3GEROsfG/akvo-products-roadmap)|   | [![](https://raw.githubusercontent.com/akvo/akvo-product-design/master/images/issuesIdeas.png)](https://trello.com/b/FTgp4qPE/product-ideas-and-issues)  |
-##Product specific links
-Comment: trello boards can be filtered by selecting menu > filter cards. For Github and Waffle, pre-filtered versions are available below.
 
 [Dropbox folder](https://www.dropbox.com/sh/lvyl6ywxobx3t47/AAD3-AKpfXtT0omx6POAIiSVa?dl=0)
+
+##Product specific links
+Comment: trello boards can be filtered by selecting menu > filter cards. For Github and Waffle, pre-filtered versions are available below.
 
 ### Akvo DASH
 * [DASH - Akvo Product Design repository] (https://github.com/akvo/akvo-product-design/issues?q=is%3Aopen+is%3Aissue+label%3ADASH)
