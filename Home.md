@@ -8,11 +8,10 @@ Welcome to the akvo-product-design wiki!
 
 
 
-|[Akvo Product Design repository] (https://github.com/akvo/akvo-product-design/issues)|   |   |
+|[Akvo Product Design repository] (https://github.com/akvo/akvo-product-design/issues)|   |[Product Workflow (waffle board)] (https://waffle.io/akvo/akvo-product-design)|
 |---|---|---|
-|![](https://raw.githubusercontent.com/akvo/akvo-product-design/master/images/designRepo.png)|   | ![](https://raw.githubusercontent.com/akvo/akvo-product-design/master/images/designRepo.png)  |
-|   |   |   |
-|   |   |   |
+|![](https://raw.githubusercontent.com/akvo/akvo-product-design/master/images/designRepo.png)|   | ![](https://raw.githubusercontent.com/akvo/akvo-product-design/master/images/waffleProdDesign.png)  |
+
 
 
 ##Product specific links
