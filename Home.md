@@ -8,9 +8,9 @@ Welcome to the akvo-product-design wiki!
 
 
 
-|![](https://raw.githubusercontent.com/akvo/akvo-product-design/master/images/designRepo.png)|   |   |
+|[Akvo Product Design repository] (https://github.com/akvo/akvo-product-design/issues)|   |   |
 |---|---|---|
-| [Akvo Product Design repository] (https://github.com/akvo/akvo-product-design/issues) |   |   |
+|![](https://raw.githubusercontent.com/akvo/akvo-product-design/master/images/designRepo.png)|   | ![](https://raw.githubusercontent.com/akvo/akvo-product-design/master/images/designRepo.png)  |
 |   |   |   |
 |   |   |   |
 
