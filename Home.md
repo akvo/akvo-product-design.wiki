@@ -12,8 +12,9 @@ Welcome to the akvo-product-design wiki!
 |---|---|---|
 |![](https://raw.githubusercontent.com/akvo/akvo-product-design/master/images/designRepo.png)|   | ![](https://raw.githubusercontent.com/akvo/akvo-product-design/master/images/waffleProdDesign.png)  |
 
-
-
+|[Product Roadmap (Trello board)] (https://trello.com/b/3GEROsfG/akvo-products-roadmap)|   |[Product Ideas and Issues (Trello board)](https://trello.com/b/FTgp4qPE/product-ideas-and-issues)|
+|---|---|---|
+|![](https://raw.githubusercontent.com/akvo/akvo-product-design/master/images/productRoadmap.png)|   | ![](https://raw.githubusercontent.com/akvo/akvo-product-design/master/images/issuesIdeas.png)  |
 ##Product specific links
 Comment: trello boards can be filtered by selecting menu > filter cards. For Github and Waffle, pre-filtered versions are available below.
 
