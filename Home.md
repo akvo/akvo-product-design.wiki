@@ -1,9 +1,9 @@
 Welcome to the akvo-product-design wiki!
 
 ## Design process
-|[Akvo Product Design - Github repo] (https://github.com/akvo/akvo-product-design/issues)|   |[Product Workflow] (https://waffle.io/akvo/akvo-product-design)|
-|---|---|---|
-|[![](https://raw.githubusercontent.com/akvo/akvo-product-design/master/images/designRepo.png)](https://github.com/akvo/akvo-product-design/issues)|   | [![](https://raw.githubusercontent.com/akvo/akvo-product-design/master/images/waffleProdDesign.png)](https://waffle.io/akvo/akvo-product-design) |
+|[Akvo Product Design - Github repo] (https://github.com/akvo/akvo-product-design/issues)|   
+|---|---|
+|[![](https://raw.githubusercontent.com/akvo/akvo-product-design/master/images/designRepo.png)](https://github.com/akvo/akvo-product-design/issues)|   
 
 |[Product Roadmap] (https://trello.com/b/3GEROsfG/akvo-products-roadmap)|   |[Product Ideas and Issues](https://trello.com/b/FTgp4qPE/product-ideas-and-issues)|
 |---|---|---|
