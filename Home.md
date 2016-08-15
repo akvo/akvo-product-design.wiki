@@ -19,7 +19,6 @@ Comment: trello boards can be filtered by selecting menu > filter cards. For Git
 
 ### Akvo FLOW
 * [FLOW - Akvo Product Design repository] (https://github.com/akvo/akvo-product-design/issues?q=is%3Aopen+is%3Aissue+label%3AFLOW)
-* [FLOW - Product Workflow (waffle board)] (https://waffle.io/akvo/akvo-product-design?label=FLOW)
 
 ### Akvo Caddisfly
 * [Caddisfly - Akvo Product Design repository] (https://github.com/akvo/akvo-product-design/issues?q=is%3Aopen+is%3Aissue+label%3ACaddisfly)
