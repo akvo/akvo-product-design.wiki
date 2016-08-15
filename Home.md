@@ -14,9 +14,9 @@ Welcome to the akvo-product-design wiki!
 ##Product specific links
 Comment: trello boards can be filtered by selecting menu > filter cards. For Github and Waffle, pre-filtered versions are available below.
 
-### Akvo DASH
-* [DASH - Akvo Product Design repository] (https://github.com/akvo/akvo-product-design/issues?q=is%3Aopen+is%3Aissue+label%3ADASH)
-* [DASH - Product Workflow (waffle board)] (https://waffle.io/akvo/akvo-product-design?label=DASH)
+### Akvo Lumen
+* [Lumen - Akvo Product Design repository] (https://github.com/akvo/akvo-product-design/issues?q=is%3Aopen+is%3Aissue+label%3ADASH)
+* [Lumen - Product Workflow (waffle board)] (https://waffle.io/akvo/akvo-product-design?label=DASH)
 
 ### Akvo FLOW
 * [FLOW - Akvo Product Design repository] (https://github.com/akvo/akvo-product-design/issues?q=is%3Aopen+is%3Aissue+label%3AFLOW)
