@@ -15,8 +15,7 @@ Welcome to the akvo-product-design wiki!
 Comment: trello boards can be filtered by selecting menu > filter cards. For Github and Waffle, pre-filtered versions are available below.
 
 ### Akvo Lumen
-* [Lumen - Akvo Product Design repository] (https://github.com/akvo/akvo-product-design/issues?q=is%3Aopen+is%3Aissue+label%3ADASH)
-* [Lumen - Product Workflow (waffle board)] (https://waffle.io/akvo/akvo-product-design?label=DASH)
+* [Lumen - Akvo Product Design repository] (https://github.com/akvo/akvo-product-design/issues?q=is%3Aopen+is%3Aissue+label%3ALumen)
 
 ### Akvo FLOW
 * [FLOW - Akvo Product Design repository] (https://github.com/akvo/akvo-product-design/issues?q=is%3Aopen+is%3Aissue+label%3AFLOW)
@@ -24,27 +23,15 @@ Comment: trello boards can be filtered by selecting menu > filter cards. For Git
 
 ### Akvo Caddisfly
 * [Caddisfly - Akvo Product Design repository] (https://github.com/akvo/akvo-product-design/issues?q=is%3Aopen+is%3Aissue+label%3ACaddisfly)
-* [Caddisfly - Product Workflow (waffle board)] (https://waffle.io/akvo/akvo-product-design?label=Caddisfly)
 
 ### Akvo RSR
 * [RSR - Akvo Product Design repository] (https://github.com/akvo/akvo-product-design/issues?q=is%3Aopen+is%3Aissue+label%3ARSR)
-* [RSR - Product Workflow (waffle board)] (https://waffle.io/akvo/akvo-product-design?label=RSR)
 
 ### Akvo Sites
 * [Sites - Akvo Product Design repository] (https://github.com/akvo/akvo-product-design/issues?q=is%3Aopen+is%3Aissue+label%3ASites)
-* [Sites - Product Workflow (waffle board)] (https://waffle.io/akvo/akvo-product-design?label=Sites)
-
-### Akvo OpenAid
-* [OpenAid - Akvo Product Design repository] (https://github.com/akvo/akvo-product-design/issues?q=is%3Aopen+is%3Aissue+label%3AOpenAid)
-* [OpenAid - Product Workflow (waffle board)] (https://waffle.io/akvo/akvo-product-design?label=OpenAid)
-
-### Akvo OpenCast
-* [OpenCast - Akvo Product Design repository] (https://github.com/akvo/akvo-product-design/issues?q=is%3Aopen+is%3Aissue+label%3AOpenCast)
-* [OpenCast - Product Workflow (waffle board)] (https://waffle.io/akvo/akvo-product-design?label=OpenCast)
 
 ### Akvopedia and Decision Support Tools
 * [Akvopedia - Akvo Product Design repository] (https://github.com/akvo/akvo-product-design/issues?q=is%3Aopen+is%3Aissue+label%3AAkvopedia)
-* [Akvopedia - Product Workflow (waffle board)] (https://waffle.io/akvo/akvo-product-design?label=Akvopedia)
 
 ## Other stuff
 [[CartoDB integration]]
